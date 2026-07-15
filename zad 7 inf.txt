@@ -1,0 +1,14 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int bok;
+    cin >> bok;
+    int obwod = 4 * bok;
+    int pole = bok * bok;
+    cout << obwod << endl;
+    cout << pole << endl;
+    
+    return 0;
+}
